@@ -15,6 +15,7 @@ public:
 private:
 
 	bool m_isPressed = false;
+	bool m_isHovered = false;
 	ColorRGBA8 m_baseColor;
 	ColorRGBA8 m_currentColor;
 	std::string m_string;
