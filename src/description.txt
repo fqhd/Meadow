@@ -1,0 +1,1 @@
+A simple minecraft-like voxel editor where blocks act as 3D pixels and can bfirst person. Also has a raytracer called pathtracer which uses vulkan to raytrace saved frames from the editor, meadow.

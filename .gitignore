@@ -6,3 +6,5 @@ build
 world.dat
 output.png
 recordings
+.env
+.vibe-backups
