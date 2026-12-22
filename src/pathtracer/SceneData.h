@@ -16,6 +16,6 @@ struct SceneData {
     int width;
     int height;
     int worldSize;
-    uint frameSeed;
+    unsigned int frameSeed;
 	CameraData camera;
 };
