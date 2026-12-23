@@ -8,3 +8,4 @@ output.png
 recordings
 .env
 .vibe-backups
+.aider*
